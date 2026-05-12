@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Ikon BBIB Singosari</title>
+  <desc id="desc">Ikon tetes semen BBIB Singosari berwarna oranye.</desc>
+  <rect width="512" height="512" rx="96" fill="#f3f0e8"/>
+  <path d="M132 90c63 40 128 54 197 43 73-11 137-41 194-88l86 336H72L132 90Z" transform="translate(-30 32) scale(.93)" fill="#ff542f"/>
+  <path d="M286 42c21 0 39 7 50 20 10 12 13 29 6 45l-21 52c-4 10-13 16-24 16h-41c-11 0-20-7-21-18L223 86c-4-25 20-44 63-44Z" fill="#ff542f"/>
+  <path d="M233 148c-11 31-13 64-4 98 8 31 6 62-4 93-11 34-10 67 5 99 12 27 13 56 1 87" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M157 250c2 37-4 69-19 95-16 28-20 59-15 92 6 37 3 69-9 95" transform="translate(30 -28)" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M338 236c-8 33-8 64 1 93 10 30 24 57 41 80 22 31 21 61 20 101" transform="translate(-4 -20)" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M165 156c21 0 37 14 37 33 0 7-2 14-7 20l-20 30c-7 9-20 9-28 2l-15-14c-6-6-10-14-11-22l-3-20c-2-17 20-29 47-29Z" fill="#ffffff"/>
+  <path d="M346 149c23 0 42 15 42 35 0 6-2 12-5 17l-21 42c-5 10-18 14-28 9l-18-10c-7-4-11-10-13-18l-9-39c-5-20 17-36 52-36Z" fill="#ffffff"/>
+</svg>

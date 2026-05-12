@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960" role="img" aria-labelledby="title desc">
+  <title id="title">Logo BBIB Singosari</title>
+  <desc id="desc">Logo BBIB Singosari dengan ikon tetes semen dan teks Setetes Mani Sejuta Harapan.</desc>
+  <rect width="960" height="960" fill="#ffffff"/>
+  <g transform="translate(120 54)">
+    <path d="M203 46c53 34 105 53 160 59l-2 8c-10 45-9 86 4 126 12 39 15 80 4 120-10 40-9 78 4 116 15 45 14 88-4 132" fill="none" stroke="#ff542f" stroke-width="0"/>
+    <path d="M215 58c88 58 180 78 277 63 104-16 196-58 278-126l156 614H25L215 58Z" fill="#ff542f"/>
+    <path d="M498 31c31 0 57 10 73 29 15 18 19 42 9 66l-30 75c-5 14-18 23-33 23h-60c-16 0-29-10-31-26l-18-104c-6-36 29-63 90-63Z" fill="#ff542f"/>
+    <path d="M401 156c-15 44-18 91-5 139 11 44 9 88-6 132-16 48-14 95 7 141 17 38 18 79 1 123" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M292 304c3 52-6 97-27 134-22 40-29 83-21 130 9 52 5 97-13 134" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M640 291c-12 47-12 91 2 132 14 42 33 80 56 113 31 44 30 86 29 142-1 49 2 85 21 126" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M274 183c29 0 51 20 51 46 0 9-4 19-10 28l-28 42c-9 12-27 12-38 2l-20-19c-9-8-14-19-15-31l-4-28c-3-23 27-40 64-40Z" fill="#ffffff"/>
+    <path d="M637 174c32 0 58 21 58 48 0 8-2 16-6 23l-29 58c-7 14-25 20-39 12l-25-14c-9-5-16-14-18-25l-13-54c-7-27 24-48 72-48Z" fill="#ffffff"/>
+  </g>
+  <text x="480" y="736" text-anchor="middle" fill="#d6af28" font-family="Arial Black, Impact, sans-serif" font-size="69" font-style="italic" font-weight="900" letter-spacing="-1">
+    SETETES MANI SEJUTA HARAPAN
+  </text>
+  <text x="480" y="827" text-anchor="middle" fill="#211d14" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="3">
+    BBIB SINGOSARI
+  </text>
+</svg>
